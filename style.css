@@ -1,0 +1,72 @@
+ :root {
+
+     --cor-primaria: #1370f9;
+     --cor-destaque: #00c0ff;
+     --cor-texto: #322a28;
+     --cor-fundo: #f1f1f3;
+     --cor-cartao: #ffffff;
+     --fonte: Arial, Helvetica, sans-serif;
+     --espaco: 16px;
+     --raio: 12px;
+ }
+
+ * {
+    box-sizing: border-box;
+ }
+
+ body {
+
+    margin: 0;
+    font-family: var(--fonte);
+    color: var(--cor-texto);
+    background: var(--cor-fundo);
+}
+
+.topo {
+
+    padding: calc(var(--espaco)*2);
+    color: #ffffff;
+    background: linear-gradient(90deg, #3a3c6f, var(--cor-primaria), var(--cor-destaque));
+}
+
+.topo h1 {
+    margin: 0;
+
+}
+
+.conteudo {
+
+    display: flex;
+    flex-direction: column;
+    gap: var(--espaco);
+    max-width: 720px;
+    margin: 0 auto;
+    padding: calc(var(--espaco)*2);
+}
+
+.cartao {
+
+    padding: calc(var(--espaco)*1.5);
+    background: var(--cor-cartao);
+    border-radius: var(--raio);
+
+}
+
+.cartao h2 {
+    margin-top: 0;
+    color: var(--cor-primaria);
+}
+
+.perfil {
+    display: flex;
+    align-items: center;
+    gap: calc(var(--espaco)*1.5);
+    color: var(--cor-primaria);
+}
+
+.foto {
+
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+}
