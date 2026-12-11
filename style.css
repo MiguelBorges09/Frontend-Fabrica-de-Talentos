@@ -70,3 +70,79 @@
     height: 120px;
     border-radius: 50%;
 }
+
+.tags {
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 0;
+    list-style: none;
+}
+
+.tags li {
+
+    padding: 6px 14px;
+    border-radius: 999px;
+    background: var(--cor-fundo);
+
+}
+
+.botao {
+
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: var(--raio);
+    color:#ffffff;
+    background: var(--cor-primaria);
+    text-decoration: none;
+
+}
+
+.botao:hover {
+
+    background: #f51092;
+}
+
+.rodape {
+
+    padding: var(--espaco);
+    text-align: center;
+    font-size: 14px;
+
+}
+
+button {
+
+    font:  inherit;
+    border: 0;
+    cursor: pointer;
+
+}
+
+
+.botao-claro {
+
+    margin-top: 8px;
+    padding: 8px 16px;
+    border-radius: var(--raio);
+    color: var(--cor-primaria);
+    background: #ffffff;
+
+}
+
+#curtir {
+
+    margin-right: 8px;
+
+}
+
+body.escuro{
+
+    --cor-text: #f1f1f3;
+    --cor-fundo: #14121f;
+    --cor-cartao: #241f33;
+
+}
+
+
